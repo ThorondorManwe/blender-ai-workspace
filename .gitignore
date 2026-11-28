@@ -1,0 +1,30 @@
+# Local inputs and generated outputs
+/work/
+
+# Local copy of the project brief
+/project_instructions.md
+
+# Generated Blender and Sandbox files
+*.blend
+*.blend[0-9]*
+*.glb
+*.gltf
+*.bin
+*.wsb
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.npmrc
+node_modules/
+.vscode/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini

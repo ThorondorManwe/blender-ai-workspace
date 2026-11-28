@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="__CITY_POLICY__">
+  <title>City Block Viewer</title>
+  <style>__CITY_STYLE__</style>
+  <script type="importmap">__CITY_IMPORTS__</script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>City Block<span> / Viewer</span></h1>
+      <label class="load">Open export<input id="files" type="file" accept=".glb,.gltf,.bin" multiple></label>
+    </header>
+    <section id="viewport" aria-label="3D city block">
+      <p id="status" role="status">Select city-block.glb or select city-block.gltf and city-block.bin together.</p>
+    </section>
+    <footer>
+      <div class="tools">
+        <label>Location <select id="locations" disabled><option value="">None</option></select></label>
+        <button id="reset" type="button" disabled>Reset view</button>
+      </div>
+      <p>Drag to orbit · Right-drag to pan · Scroll to zoom · Click to select</p>
+    </footer>
+  </main>
+  <script type="module">__CITY_SCRIPT__</script>
+</body>
+</html>
